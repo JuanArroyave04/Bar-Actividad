@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Origen Bar de Autor presenta una experiencia de cocteleria premium en Medellin con carta de autor, reservas y una atmosfera cinematografica."
+  >
+  <title>Origen Bar de Autor | Cocteleria de autor en Medellin</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Navegacion principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de Origen Bar de Autor">
+        <img class="logo" src="assets/img/logo-origen.svg" alt="Logotipo de Origen Bar de Autor">
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-menu"
+        aria-label="Abrir menu de navegacion"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel" id="site-menu">
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#destacados">Destacados</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+          <li><a href="#ubicacion">Ubicacion</a></li>
+        </ul>
+        <a class="btn nav-cta" href="#reservas">Reservar</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <img
+        class="hero-bg"
+        src="assets/img/hero-cocktail-bar.jpg"
+        alt="Bar de cocteleria con iluminacion tenue, botellas exhibidas y ambiente sofisticado"
+      >
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <div class="hero-copy">
+          <span class="eyebrow">Medellin · Cocteleria de autor</span>
+          <h1>Noches con caracter, servicio preciso y una barra hecha para recordar.</h1>
+          <p>
+            Origen Bar de Autor combina destilados seleccionados, ingredientes locales y una direccion
+            estetica sobria para crear una experiencia premium, intima y contemporanea.
+          </p>
+          <div class="hero-actions">
+            <button class="btn primary" type="button" onclick="reservarMesa()">Reservar experiencia</button>
+            <a class="btn ghost" href="#carta">Explorar carta</a>
+          </div>
+        </div>
+
+        <aside class="hero-note glass-card reveal">
+          <span class="note-label">Sesion destacada</span>
+          <h2>Bar de autor con puesta en escena cinematografica</h2>
+          <p>
+            Barra central, luz calida, playlists curadas y cocteles que equilibran tecnica, aroma y
+            presentacion.
+          </p>
+          <ul class="note-list">
+            <li>Reservas sugeridas desde las 7:00 p. m.</li>
+            <li>Maridajes ligeros y servicio en mesa</li>
+            <li>Capacidad ideal para citas y reuniones privadas</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section experience-section">
+      <div class="section-copy reveal">
+        <span class="eyebrow">La experiencia del bar</span>
+        <h2>Una barra pensada para conversaciones largas y detalles bien ejecutados.</h2>
+        <p>
+          En Origen cada servicio busca el mismo efecto: hacer que la noche se sienta medida, elegante y
+          personal. La musica acompana sin imponerse, la iluminacion favorece la atmosfera y la carta se
+          construye alrededor de sabores limpios, notas ahumadas y contrastes frescos.
+        </p>
+        <div class="experience-points">
+          <article class="detail-card">
+            <strong>Mixologia precisa</strong>
+            <p>Recetas equilibradas, cristaleria cuidada y terminaciones con acentos citricos, cafe o especias.</p>
+          </article>
+          <article class="detail-card">
+            <strong>Ambiente sofisticado</strong>
+            <p>Texturas oscuras, dorados tenues y una puesta en escena que eleva la percepcion del lugar.</p>
+          </article>
+          <article class="detail-card">
+            <strong>Servicio cercano</strong>
+            <p>Asesoria para elegir el coctel ideal segun intensidad, perfil aromatico y momento de la noche.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="experience-visual reveal">
+        <img
+          src="assets/img/bartender-preparing-drink.jpg"
+          alt="Bartender preparando un coctel de autor con tecnica profesional en la barra"
+        >
+        <div class="experience-badge glass-card">
+          <span>Especialidad de la casa</span>
+          <strong>12 creaciones de autor</strong>
+          <p>Una carta corta, refinada y pensada para repetir visita.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="carta" class="section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Carta de autor</span>
+        <h2>Cocteleria con identidad, textura y una presentacion impecable.</h2>
+        <p>
+          La seleccion combina perfiles citricos, notas tostadas y preparaciones de autor para un servicio
+          que se siente actual, premium y listo para presentar.
+        </p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card featured reveal">
+          <img
+            src="assets/img/cocktail-signature-01.jpg"
+            alt="Seleccion de cocteles de autor servidos en copas elegantes sobre la barra"
+          >
+          <div class="menu-card-body">
+            <div class="menu-meta">
+              <span class="tag">Signature Flight</span>
+              <strong>$54.000</strong>
+            </div>
+            <h3>Trilogia Origen</h3>
+            <p>Degustacion de tres perfiles de la casa: herbal, citrico y especiado, servidos en secuencia.</p>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <img
+            src="assets/img/cocktail-signature-02.jpg"
+            alt="Coctel rojo de autor con garnish citrico en una barra iluminada"
+          >
+          <div class="menu-card-body">
+            <div class="menu-meta">
+              <span class="tag">Autor</span>
+              <strong>$31.000</strong>
+            </div>
+            <h3>Fuego de Granada</h3>
+            <p>Red blend con frutos rojos, naranja deshidratada y un final sedoso pensado para sobremesa.</p>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <img
+            src="assets/img/cocktail-signature-03.jpg"
+            alt="Espresso martini servido en copa coupe sobre barra de madera"
+          >
+          <div class="menu-card-body">
+            <div class="menu-meta">
+              <span class="tag">After Dinner</span>
+              <strong>$29.000</strong>
+            </div>
+            <h3>Espresso Nocturno</h3>
+            <p>Cafe, licor de cacao y espuma tersa para cerrar la noche con profundidad y elegancia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="destacados" class="section highlights-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Cocteles destacados</span>
+        <h2>Una propuesta visual y sensorial lista para impresionar a cliente final.</h2>
+      </div>
+
+      <div class="highlights-layout">
+        <article class="highlight-panel glass-card reveal">
+          <h3>Maridaje ligero</h3>
+          <p>Tapas para compartir, bocados salinos y contrastes frescos pensados para acompanar la barra.</p>
+          <ul class="feature-list">
+            <li>Aceitunas aliñadas y almendras tostadas</li>
+            <li>Brioche con mantequilla especiada</li>
+            <li>Selecciones para dos o cuatro personas</li>
+          </ul>
+        </article>
+
+        <article class="highlight-panel image-panel reveal">
+          <img
+            src="assets/img/bar-interior.jpg"
+            alt="Interior premium de bar con iluminacion ambiental y mobiliario elegante"
+          >
+        </article>
+
+        <article class="highlight-panel metrics-panel reveal">
+          <div class="metric">
+            <strong>7 p. m. - 1 a. m.</strong>
+            <span>Horario ideal para cenas tardias y cocteleria nocturna</span>
+          </div>
+          <div class="metric">
+            <strong>Reserva guiada</strong>
+            <span>Confirmacion visual con validaciones claras y sin errores de consola</span>
+          </div>
+          <div class="metric">
+            <strong>Presentacion premium</strong>
+            <span>Diseño responsive con foco en acabados, ritmo visual y legibilidad</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reservas" class="section booking-section">
+      <div class="booking-copy reveal">
+        <span class="eyebrow">Reserva</span>
+        <h2>Agenda una visita con una experiencia de confirmacion limpia y profesional.</h2>
+        <p>
+          Completa tus datos y selecciona la fecha ideal. El formulario valida nombre, telefono colombiano,
+          numero de personas, fecha y hora antes de mostrar la confirmacion.
+        </p>
+      </div>
+
+      <form id="reservationForm" class="booking-form reveal" novalidate>
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Ej: Mariana Lopez" autocomplete="name">
+
+        <label for="telefono">Telefono</label>
+        <input id="telefono" name="telefono" type="tel" inputmode="numeric" placeholder="3001234567" autocomplete="tel">
+
+        <label for="personas">Numero de personas</label>
+        <input id="personas" name="personas" type="number" min="1" max="8" step="1" value="2">
+
+        <label for="fecha">Fecha</label>
+        <input id="fecha" name="fecha" type="date">
+
+        <label for="hora">Hora</label>
+        <input id="hora" name="hora" type="time" min="18:00" max="23:30" step="900">
+
+        <button class="btn primary" type="submit">Confirmar reserva</button>
+        <p id="mensajeReserva" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="ubicacion" class="section contact-section">
+      <div class="contact-copy reveal">
+        <span class="eyebrow">Ubicacion y contacto</span>
+        <h2>Una direccion pensada para citas, reuniones y noches de autor en Medellin.</h2>
+        <p>
+          Origen Bar de Autor se presenta como un concepto urbano de escala boutique. La experiencia propone
+          una llegada sencilla, contacto directo y una narrativa visual coherente en todos los puntos.
+        </p>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <h3>Direccion</h3>
+            <p>Carrera 43F #10-38, El Poblado<br>Medellin, Colombia</p>
+          </article>
+          <article class="contact-card">
+            <h3>Horarios</h3>
+            <p>Martes a sabado<br>7:00 p. m. a 1:00 a. m.</p>
+          </article>
+          <article class="contact-card">
+            <h3>Contacto</h3>
+            <p>reservas@origenbar.co<br>+57 300 123 4567</p>
+          </article>
+        </div>
+      </div>
+
+      <aside class="contact-panel glass-card reveal">
+        <h3>Reserva recomendada para</h3>
+        <ul class="feature-list">
+          <li>Citas y aniversarios</li>
+          <li>Encuentros privados de 2 a 8 personas</li>
+          <li>Experiencias con cocteleria premium y servicio guiado</li>
+        </ul>
+        <a class="btn ghost" href="https://maps.google.com/?q=Carrera+43F+10-38+Medellin" target="_blank" rel="noreferrer">
+          Ver ubicacion referencial
+        </a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Origen Bar de Autor. Proyecto academico con presentacion premium y contenido ficticio.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
